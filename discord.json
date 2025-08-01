@@ -1,0 +1,12 @@
+{
+    "authorization_endpoint": "https://discord.com/oauth2/authorize",
+    "token_endpoint": "https://discord.com/api/oauth2/token",
+    "scopes": ["email", "identify"],
+    "userinfo_endpoint": "https://discord.com/api/users/@me",
+    "user_profile": {
+        "id_key": "id",
+        "email_key": "email",
+        "first_name_key": "given_name",
+        "last_name_key": "family_name"
+    }
+}
